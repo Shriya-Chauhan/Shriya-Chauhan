@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/3085.jpg" width="180" /></p>
 
-> You cannot go into battle believing you will lose.
 
-**— Akisame Koetsuji**  
-*KenIchi: The Mightiest Disciple*
+> There are worthless things, but there are no meaningless things.
+
+**— Kotomine Kirei**  
+*Fate/stay night*
 
 <!--END_ANIME_QUOTE-->
 

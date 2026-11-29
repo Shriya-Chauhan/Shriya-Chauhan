@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b14545-WjCGUsYLCEVn.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/41605.jpg" width="180" /></p>
 
-> I prefer to be a humble dreamer, with visions to be realized, rather than the ruler of people with no dreams or desires.
+> If you claim to love humans, that should include their lies and betrayals, their sins and ugliness, their jealousy and immaturity, their hatred and conflicts.
 
-**— Moritaka Mashiro**  
-*Bakuman.*
+**— Myouri Unzen**  
+*Medaka Box*
 
 <!--END_ANIME_QUOTE-->
 

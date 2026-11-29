@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b14545-WjCGUsYLCEVn.png" width="180" /></p>
 
+> I prefer to be a humble dreamer, with visions to be realized, rather than the ruler of people with no dreams or desires.
 
-> There are worthless things, but there are no meaningless things.
-
-**— Kotomine Kirei**  
-*Fate/stay night*
+**— Moritaka Mashiro**  
+*Bakuman.*
 
 <!--END_ANIME_QUOTE-->
 

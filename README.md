@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/41605.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b41139-IZKR3qngS1Lf.png" width="180" /></p>
 
-> If you claim to love humans, that should include their lies and betrayals, their sins and ugliness, their jealousy and immaturity, their hatred and conflicts.
+> Life is like a playground swing, the higher and farther forward you go as you swing, it carries the risk of falling just as far back.
 
-**— Myouri Unzen**  
-*Medaka Box*
+**— Jiro**  
+*Toriko*
 
 <!--END_ANIME_QUOTE-->
 

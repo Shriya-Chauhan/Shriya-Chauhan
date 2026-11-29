@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b41139-IZKR3qngS1Lf.png" width="180" /></p>
 
-> Life is like a playground swing, the higher and farther forward you go as you swing, it carries the risk of falling just as far back.
 
-**— Jiro**  
-*Toriko*
+> I hate this town. It’s too filled with memories I’d rather forget. I go to school every day, hang out with my friends, and then go home. There’s no place I’d rather not go ever again. I wonder if anything will ever change? Will that day ever come?
+
+**— Okazaki Tomoya**  
+*Clannad*
 
 <!--END_ANIME_QUOTE-->
 

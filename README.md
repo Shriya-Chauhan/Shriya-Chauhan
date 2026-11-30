@@ -53,10 +53,10 @@
 
 
 
-> I hate this town. It’s too filled with memories I’d rather forget. I go to school every day, hang out with my friends, and then go home. There’s no place I’d rather not go ever again. I wonder if anything will ever change? Will that day ever come?
+> Sometimes living can be hard! But it's only because we're alive that we can make each other laugh, cry, and be happy!
 
-**— Okazaki Tomoya**  
-*Clannad*
+**— Honda Tohru**  
+*Fruits Basket*
 
 <!--END_ANIME_QUOTE-->
 

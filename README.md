@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b116-DV0Kf8F2vSsW.png" width="180" /></p>
 
-> My mother told me something long ago. She said “The world belongs to you just as much as you belong to the world”. For you were born and that gives you the right to exist.
 
-**— Lacus Clyne**  
-*Mobile Suit Gundam SEED*
+> It's better not to look for more meaning than there is in a name. You'll lose sight of a lot more than you notice.
+
+**— Asuna Yūki**  
+*Sword Art Online II*
 
 <!--END_ANIME_QUOTE-->
 

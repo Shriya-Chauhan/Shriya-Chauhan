@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b735-C85KgkJl660I.jpg" width="180" /></p>
 
+> I know you play by higher standards, but at least give me credit for the nose.
 
-> It's better not to look for more meaning than there is in a name. You'll lose sight of a lot more than you notice.
-
-**— Asuna Yūki**  
-*Sword Art Online II*
+**— Genkai**  
+*Yu Yu Hakusho*
 
 <!--END_ANIME_QUOTE-->
 

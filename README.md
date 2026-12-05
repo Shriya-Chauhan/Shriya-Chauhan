@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b43282-kYrfRKACKpkD.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b81237-9BFr3lgvTZ6V.png" width="180" /></p>
 
-> When someone does something nice for you… shut up and accept it!
+> Rules make the world work. They don't protect you.
 
-**— Tsugumi**  
-*Guilty Crown*
+**— Osamu Mikumo**  
+*World Trigger*
 
 <!--END_ANIME_QUOTE-->
 

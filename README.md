@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/n601-CVySkaFQgsPW.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b43282-kYrfRKACKpkD.png" width="180" /></p>
 
-> To become a monster like me, is to admit you were too weak to remain a human.
+> When someone does something nice for you… shut up and accept it!
 
-**— Alucard**  
-*Hellsing*
+**— Tsugumi**  
+*Guilty Crown*
 
 <!--END_ANIME_QUOTE-->
 

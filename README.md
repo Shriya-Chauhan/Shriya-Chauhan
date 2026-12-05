@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b81237-9BFr3lgvTZ6V.png" width="180" /></p>
 
-> Rules make the world work. They don't protect you.
 
-**— Osamu Mikumo**  
-*World Trigger*
+> I am not a friend of justice. I am an enemy of evil.
+
+**— Senjougahara Hitagi**  
+*Bakemonogatari*
 
 <!--END_ANIME_QUOTE-->
 

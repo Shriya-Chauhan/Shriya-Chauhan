@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/6532.jpg" width="180" /></p>
 
-> No one knows what’s going to happen to the world. But I believe we have the ability to deal with that. Although we cannot change the past - we can change the future. We can change it into the world we desire.
 
-**— Saji Crossroad**  
-*Mobile Suit Gundam 00*
+> If fate is a millstone, then we are the grist. There is nothing we can do. So I wish for strength. If I cannot protect them from the wheel, then give me a strong blade, and enough strength... to shatter fate.
+
+**— Kurosaki Ichigo**  
+*Bleach*
 
 <!--END_ANIME_QUOTE-->
 

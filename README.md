@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/6532.jpg" width="180" /></p>
 
+> No one knows what’s going to happen to the world. But I believe we have the ability to deal with that. Although we cannot change the past - we can change the future. We can change it into the world we desire.
 
-> I am not a friend of justice. I am an enemy of evil.
-
-**— Senjougahara Hitagi**  
-*Bakemonogatari*
+**— Saji Crossroad**  
+*Mobile Suit Gundam 00*
 
 <!--END_ANIME_QUOTE-->
 

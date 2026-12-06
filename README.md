@@ -53,10 +53,10 @@
 
 
 
-> If fate is a millstone, then we are the grist. There is nothing we can do. So I wish for strength. If I cannot protect them from the wheel, then give me a strong blade, and enough strength... to shatter fate.
+> Conflict is humanity's primal instinct. Eliminating it would mean eliminating humanity itself.
 
-**— Kurosaki Ichigo**  
-*Bleach*
+**— Kotomine Kirei**  
+*Fate/Zero*
 
 <!--END_ANIME_QUOTE-->
 

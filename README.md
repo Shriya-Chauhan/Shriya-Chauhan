@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg" width="180" /></p>
 
+> I'm the sniper king, sogeking.
 
-> Conflict is humanity's primal instinct. Eliminating it would mean eliminating humanity itself.
-
-**— Kotomine Kirei**  
-*Fate/Zero*
+**— Usopp**  
+*One Piece*
 
 <!--END_ANIME_QUOTE-->
 

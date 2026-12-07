@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b167188-sIc58SKApmcj.png" width="180" /></p>
 
-> I'm the sniper king, sogeking.
+> What's important is not what's right, but what we believe is right.
 
-**— Usopp**  
-*One Piece*
+**— Escha Malier**  
+*Atelier Escha & Logy: Alchemists of the Dusk Sky*
 
 <!--END_ANIME_QUOTE-->
 

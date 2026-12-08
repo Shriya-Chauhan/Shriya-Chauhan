@@ -53,10 +53,10 @@
 
 
 
-> Being strong isn't just about having power or move, it about one's spirit
+> Being good guys for once would be super-dupulous!
 
-**— Roronoa Zoro**  
-*One Piece*
+**— Kojirou**  
+*Pokémon*
 
 <!--END_ANIME_QUOTE-->
 

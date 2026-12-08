@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b167188-sIc58SKApmcj.png" width="180" /></p>
 
-> What's important is not what's right, but what we believe is right.
 
-**— Escha Malier**  
-*Atelier Escha & Logy: Alchemists of the Dusk Sky*
+> Being strong isn't just about having power or move, it about one's spirit
+
+**— Roronoa Zoro**  
+*One Piece*
 
 <!--END_ANIME_QUOTE-->
 

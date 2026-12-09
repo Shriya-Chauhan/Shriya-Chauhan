@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b24502-TJE8JeOERvj0.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b13783-FvmhRaCOKzKQ.png" width="180" /></p>
 
-> What is the resulting amperage when applying 3.0V to a conductor with 20ohm resistance?
+> If there's someone you wish to see, then you are no longer alone.
 
-**— Yuzuru Otonashi**  
-*Angel Beats!*
+**— Takashi Natsume**  
+*Natsume Yuujinchou*
 
 <!--END_ANIME_QUOTE-->
 

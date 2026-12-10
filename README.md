@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b13783-FvmhRaCOKzKQ.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png" width="180" /></p>
 
-> If there's someone you wish to see, then you are no longer alone.
+> Don’t worry about what other people think. Hold your head up high and plunge forward.
 
-**— Takashi Natsume**  
-*Natsume Yuujinchou*
+**— Izuku Midoriya**  
+*My Hero Academia*
 
 <!--END_ANIME_QUOTE-->
 

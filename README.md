@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b89028-8w1I9o1ISHMg.png" width="180" /></p>
 
-> Don’t worry about what other people think. Hold your head up high and plunge forward.
 
-**— Izuku Midoriya**  
-*My Hero Academia*
+> You're a hero to other poor people, Fujioka. You've shown the world that even a poor person can excel at an elite private academy. It must be hard for you to constantly be looked down upon by others... Spurned, neglected, but that doesn't matter now. Long live the poor! We welcome you, poor man, to our world... of beauty!
+
+**— Suoh Tamaki**  
+*Ouran High School Host Club*
 
 <!--END_ANIME_QUOTE-->
 

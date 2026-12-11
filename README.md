@@ -53,10 +53,10 @@
 
 
 
-> You're a hero to other poor people, Fujioka. You've shown the world that even a poor person can excel at an elite private academy. It must be hard for you to constantly be looked down upon by others... Spurned, neglected, but that doesn't matter now. Long live the poor! We welcome you, poor man, to our world... of beauty!
+> The greatest freedom is the freedom not to get involved.
 
-**— Suoh Tamaki**  
-*Ouran High School Host Club*
+**— Yang Wenli**  
+*Legend of the Galactic Heroes*
 
 <!--END_ANIME_QUOTE-->
 

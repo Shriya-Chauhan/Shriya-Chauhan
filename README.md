@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b14020-r0qXmjKEWv7L.png" width="180" /></p>
 
+> Aah... I said I'd "answer you" ... Not that I'd "give you a straight answer".
 
-> The greatest freedom is the freedom not to get involved.
-
-**— Yang Wenli**  
-*Legend of the Galactic Heroes*
+**— Xerxes Break**  
+*Pandora Hearts*
 
 <!--END_ANIME_QUOTE-->
 

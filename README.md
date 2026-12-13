@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png" width="180" /></p>
 
-> Is it wrong to do stuff by yourself? If someone worked hard on their own until now, why do they have to face rejection here?
 
-**— Hachiman Hikigaya**  
-*My Teen Romantic Comedy SNAFU*
+> Do you humans ever listen to the cries of mercy coming from the pigs and cows you slaughter?
+
+**— Meruem**  
+*Hunter x Hunter*
 
 <!--END_ANIME_QUOTE-->
 

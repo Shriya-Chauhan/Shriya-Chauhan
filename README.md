@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b14020-r0qXmjKEWv7L.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png" width="180" /></p>
 
-> Aah... I said I'd "answer you" ... Not that I'd "give you a straight answer".
+> Is it wrong to do stuff by yourself? If someone worked hard on their own until now, why do they have to face rejection here?
 
-**— Xerxes Break**  
-*Pandora Hearts*
+**— Hachiman Hikigaya**  
+*My Teen Romantic Comedy SNAFU*
 
 <!--END_ANIME_QUOTE-->
 

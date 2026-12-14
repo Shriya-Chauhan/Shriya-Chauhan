@@ -53,10 +53,10 @@
 
 
 
-> Do you humans ever listen to the cries of mercy coming from the pigs and cows you slaughter?
+> If it's something I can only cry about in my heart, it's almost like a sin.
 
-**— Meruem**  
-*Hunter x Hunter*
+**— Yuki Kuran**  
+*Vampire Knight*
 
 <!--END_ANIME_QUOTE-->
 

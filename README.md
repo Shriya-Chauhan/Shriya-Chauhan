@@ -53,10 +53,10 @@
 
 
 
-> If it's something I can only cry about in my heart, it's almost like a sin.
+> Never show your weapons in front of the next of kin. if you can't do that, then I don't want you in my unit.
 
-**— Yuki Kuran**  
-*Vampire Knight*
+**— Akitaru Obi**  
+*Fire Force*
 
 <!--END_ANIME_QUOTE-->
 

@@ -53,10 +53,10 @@
 
 
 
-> Never show your weapons in front of the next of kin. if you can't do that, then I don't want you in my unit.
+> We're all born with selfish desires so we can relate to those feelings in others. But kindness is created individually by each person... So it's easy to misunderstand when someone is trying to be kind to you... But, Tohru, people's differences are something to celebrate.
 
-**— Akitaru Obi**  
-*Fire Force*
+**— Kyoko Honda**  
+*Fruits Basket*
 
 <!--END_ANIME_QUOTE-->
 

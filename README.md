@@ -53,10 +53,10 @@
 
 
 
-> We're all born with selfish desires so we can relate to those feelings in others. But kindness is created individually by each person... So it's easy to misunderstand when someone is trying to be kind to you... But, Tohru, people's differences are something to celebrate.
+> [To Orihime] You're just in time. Watch closely. This is the moment that the man you've put your hope in will lose his life.
 
-**— Kyoko Honda**  
-*Fruits Basket*
+**— Ulquiorra Schiffer**  
+*Bleach*
 
 <!--END_ANIME_QUOTE-->
 

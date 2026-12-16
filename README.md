@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b6977-rCtlFRoYgE07.png" width="180" /></p>
 
+> Because we can’t understand each other, it makes us want to make things clear even more.
 
-> [To Orihime] You're just in time. Watch closely. This is the moment that the man you've put your hope in will lose his life.
-
-**— Ulquiorra Schiffer**  
-*Bleach*
+**— Sawako Kuronuma**  
+*Kimi ni Todoke: From Me to You*
 
 <!--END_ANIME_QUOTE-->
 

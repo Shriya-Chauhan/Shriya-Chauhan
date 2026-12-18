@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b46305-CiZOEqz5u1mk.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png" width="180" /></p>
 
-> You are really red. It would be fun to hang you from a traffic light, and stop cars.
+> Rejection is a part of any man’s life. If you can’t accept and move past rejection, or at least use it as writing material - you’re not a real man.
 
-**— Kuroyukihime**  
-*Accel World*
+**— Jiraiya**  
+*Naruto*
 
 <!--END_ANIME_QUOTE-->
 

@@ -53,10 +53,10 @@
 
 
 
-> You keep your nerves on edge and you're always ready to lash out. You distance yourself from everyone. It's because you are afraid of people. YOU are the weakest person in this village.
+> There are two kinds of fights. As long as we place ourselves in battle, we must always know the difference, a fight to defend life or a fight to defend pride.
 
-**— Takuan Sōhō**  
-*Vagabond*
+**— Ukitake Jyuushirou**  
+*Bleach*
 
 <!--END_ANIME_QUOTE-->
 

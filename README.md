@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b65297-wz0HpmuUjolX.png" width="180" /></p>
 
-> To kill the one you love... If someone else will do it anyway, I'd rather do it myself.
 
-**— Kurome**  
-*Akame ga Kill!*
+> You keep your nerves on edge and you're always ready to lash out. You distance yourself from everyone. It's because you are afraid of people. YOU are the weakest person in this village.
+
+**— Takuan Sōhō**  
+*Vagabond*
 
 <!--END_ANIME_QUOTE-->
 

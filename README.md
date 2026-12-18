@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2423-RO5MyoXSA9OL.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b65297-wz0HpmuUjolX.png" width="180" /></p>
 
-> Rejection is a part of any man’s life. If you can’t accept and move past rejection, or at least use it as writing material - you’re not a real man.
+> To kill the one you love... If someone else will do it anyway, I'd rather do it myself.
 
-**— Jiraiya**  
-*Naruto*
+**— Kurome**  
+*Akame ga Kill!*
 
 <!--END_ANIME_QUOTE-->
 

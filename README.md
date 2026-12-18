@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b46305-CiZOEqz5u1mk.png" width="180" /></p>
 
-> I will do what I can, even if my chance of passing is minuscule, if that will allow me to move forward.
+> You are really red. It would be fun to hang you from a traffic light, and stop cars.
 
-**— Edward Elric**  
-*Fullmetal Alchemist*
+**— Kuroyukihime**  
+*Accel World*
 
 <!--END_ANIME_QUOTE-->
 

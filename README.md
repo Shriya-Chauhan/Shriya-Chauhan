@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b89019-sH6Zg8rpfPWD.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b24509-5PH1LI0pluva.jpg" width="180" /></p>
 
-> You never appreciate the irreplaceable things in life until they're gone. Like summer vacation... or brothers.
+> Knockin' on Heaven's Door.
 
-**— Umaru Doma**  
-*Himouto! Umaru-chan*
+**— TK**  
+*Angel Beats!*
 
 <!--END_ANIME_QUOTE-->
 

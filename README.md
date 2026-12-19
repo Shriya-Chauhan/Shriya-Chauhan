@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b236-xWbhQJYxYn2P.png" width="180" /></p>
 
-> People can wish for anything. Happiness or unhappiness. No matter what kind of choice you made, it was the result you chose... As long as you're not regretting the result, it is all right.
 
-**— Yuuko Ichihara**  
-*xxxHOLiC*
+> Studying is important, but I think love is too. It's the last summer of high school. It's a precious time that won't come again.
+
+**— Kaizaki Arata**  
+*ReLIFE*
 
 <!--END_ANIME_QUOTE-->
 

@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b89019-sH6Zg8rpfPWD.png" width="180" /></p>
 
+> You never appreciate the irreplaceable things in life until they're gone. Like summer vacation... or brothers.
 
-> Studying is important, but I think love is too. It's the last summer of high school. It's a precious time that won't come again.
-
-**— Kaizaki Arata**  
-*ReLIFE*
+**— Umaru Doma**  
+*Himouto! Umaru-chan*
 
 <!--END_ANIME_QUOTE-->
 

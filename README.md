@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/n601-CVySkaFQgsPW.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b180692-rPGXuxhcKw5N.png" width="180" /></p>
 
-> Stop Whining! All I did was cut off your stupid legs! Summon your demons! Transform yourself! Regenerate your legs! Stand up! Pick up your gun and attack me! Do something! The night is still so young, and the real fun is yet to start! Hurry, hurry, hurry, HURRY!!!
+> It shouldn’t be like this. How can I be so useless? Nothing has changed at all. Whether it’s my game console or a friend’s cat. I even failed to protect a junior.
 
-**— Alucard**  
-*Hellsing*
+**— Kafka Hibino**  
+*Kaiju No. 8*
 
 <!--END_ANIME_QUOTE-->
 

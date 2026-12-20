@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b24509-5PH1LI0pluva.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b81853-CY99xwoziDG4.png" width="180" /></p>
 
-> Knockin' on Heaven's Door.
+> I say... that people do not live just so that they can someday die. It is because they are alive that they someday die. There is no point to living. The same goes for judgment. Judgment must be performed hand in hand with both life and death. It is something that must be performed hand in hand with humans.
 
-**— TK**  
-*Angel Beats!*
+**— Decim**  
+*Death Parade*
 
 <!--END_ANIME_QUOTE-->
 

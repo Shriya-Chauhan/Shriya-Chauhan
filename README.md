@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b180692-rPGXuxhcKw5N.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b126824-MqsCncTO1qpv.png" width="180" /></p>
 
-> It shouldn’t be like this. How can I be so useless? Nothing has changed at all. Whether it’s my game console or a friend’s cat. I even failed to protect a junior.
+> You're only human. You're not some mythical immortal who can save everyone. You can be wounded, scarred, brought low. Only human.
 
-**— Kafka Hibino**  
-*Kaiju No. 8*
+**— Maomao**  
+*The Apothecary Diaries*
 
 <!--END_ANIME_QUOTE-->
 

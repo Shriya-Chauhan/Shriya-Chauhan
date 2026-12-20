@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b81853-CY99xwoziDG4.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/n601-CVySkaFQgsPW.jpg" width="180" /></p>
 
-> I say... that people do not live just so that they can someday die. It is because they are alive that they someday die. There is no point to living. The same goes for judgment. Judgment must be performed hand in hand with both life and death. It is something that must be performed hand in hand with humans.
+> Stop Whining! All I did was cut off your stupid legs! Summon your demons! Transform yourself! Regenerate your legs! Stand up! Pick up your gun and attack me! Do something! The night is still so young, and the real fun is yet to start! Hurry, hurry, hurry, HURRY!!!
 
-**— Decim**  
-*Death Parade*
+**— Alucard**  
+*Hellsing*
 
 <!--END_ANIME_QUOTE-->
 

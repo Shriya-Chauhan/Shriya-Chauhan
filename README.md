@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b1353-xsZhvfi7IFzT.png" width="180" /></p>
 
-> There's probably no one who's more of a realist than the unpopular loner. I have lived my life with the Three Nevers of the Unpopular: Never to hold (hope), Never to open (your heart), and Never to treasure (sweet words).
+> [to Sesshoumaru after he steals the Tetsuaiga] Blah, blah, blah. A guy gets his hands on a new sword, and already he's lookin' for a soap box to stand on and preach it to the world!
 
-**— Hachiman Hikigaya**  
-*My Teen Romantic Comedy SNAFU*
+**— Inuyasha**  
+*InuYasha*
 
 <!--END_ANIME_QUOTE-->
 

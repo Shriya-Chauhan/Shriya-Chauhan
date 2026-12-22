@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b138102-ZOAu9jI2d5ke.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/621.jpg" width="180" /></p>
 
-> I apologize for the intrusion, but…may I have the honor of taking your life?
+> Little Hellsing chicky, I'm coming to find you. Come out and play, little Hellsing. It's going to be a lot of fun. We just want to torture you, kill you, maybe skullfuck your corpse a couple of times, burn your house to the ground, go home, and masturbate, okay?
 
-**— Yor Forger**  
-*Spy x Family*
+**— Jan Valentine**  
+*Hellsing*
 
 <!--END_ANIME_QUOTE-->
 

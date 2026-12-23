@@ -53,10 +53,10 @@
 
 
 
-> That's right. It's not like I ever felt superior to anyone else because I could see ghosts. And I never planned to take it up as a profession. Hell, I never even felt the need to use my ability to help others. All I ever wanted was the normal life I couldn't have. I've finally achieved what I always wanted.
+> Life isn't just doing things for yourself. It's possible to live in such a way that other people's happiness, makes you happy too.
 
-**— Kurosaki Ichigo**  
-*Bleach*
+**— Asuna Yūki**  
+*Sword Art Online*
 
 <!--END_ANIME_QUOTE-->
 

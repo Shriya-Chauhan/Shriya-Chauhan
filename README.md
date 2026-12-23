@@ -53,10 +53,10 @@
 
 
 
-> Love is based on unpredictable events.
+> That's right. It's not like I ever felt superior to anyone else because I could see ghosts. And I never planned to take it up as a profession. Hell, I never even felt the need to use my ability to help others. All I ever wanted was the normal life I couldn't have. I've finally achieved what I always wanted.
 
-**— Kotarō Katsura**  
-*Gintama*
+**— Kurosaki Ichigo**  
+*Bleach*
 
 <!--END_ANIME_QUOTE-->
 

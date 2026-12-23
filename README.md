@@ -53,10 +53,10 @@
 
 
 
-> Life isn't just doing things for yourself. It's possible to live in such a way that other people's happiness, makes you happy too.
+> Take advantage of what you have, while you have it.
 
-**— Asuna Yūki**  
-*Sword Art Online*
+**— Korosensei**  
+*Assassination Classroom 2nd Season*
 
 <!--END_ANIME_QUOTE-->
 

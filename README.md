@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67751-wfoNe4W9UHTc.png" width="180" /></p>
 
-> Sometimes, we have to look beyond what we want and do what's best.
+> If you simply obey orders without question to protect your master, that isn't your greatest wish, but your greatest tragedy.
 
-**— Piccolo**  
-*Dragon Ball*
+**— Jae-ha**  
+*Yona of the Dawn*
 
 <!--END_ANIME_QUOTE-->
 

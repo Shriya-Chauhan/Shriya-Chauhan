@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b914-KuS8AWjqBrqa.jpg" width="180" /></p>
 
+> Sometimes, we have to look beyond what we want and do what's best.
 
-> Take advantage of what you have, while you have it.
-
-**— Korosensei**  
-*Assassination Classroom 2nd Season*
+**— Piccolo**  
+*Dragon Ball*
 
 <!--END_ANIME_QUOTE-->
 

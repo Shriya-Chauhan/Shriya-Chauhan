@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67751-wfoNe4W9UHTc.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png" width="180" /></p>
 
-> If you simply obey orders without question to protect your master, that isn't your greatest wish, but your greatest tragedy.
+> *To Gajeel Redfox* You guys are complete idiots! I feel so sorry for you, I think I\'m tearing up. Phantom Lord? The spirit ruler? What a joke; I\'m not afraid of you at all!
 
-**— Jae-ha**  
-*Yona of the Dawn*
+**— Lucy Heartfilia**  
+*Fairy Tail*
 
 <!--END_ANIME_QUOTE-->
 

@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b5186-izgXf2S86K9u.png" width="180" /></p>
 
-> *To Gajeel Redfox* You guys are complete idiots! I feel so sorry for you, I think I\'m tearing up. Phantom Lord? The spirit ruler? What a joke; I\'m not afraid of you at all!
 
-**— Lucy Heartfilia**  
-*Fairy Tail*
+> History is always made by the wisdom of the old and the passion of the young. Pave the way for a new age, youngsters of the next generation!
+
+**— Donten ni Warau**  
+*Laughing Under the Clouds*
 
 <!--END_ANIME_QUOTE-->
 

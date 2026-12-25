@@ -53,10 +53,10 @@
 
 
 
-> I don't understand what I say that makes people so mad. I don't understand how they feel. I know that's because I haven't properly socialized, I've tried to learn. I've tried to study up on it, but I just don't know what's right.
+> Do you have enough swords, King of Heroes?
 
-**— Hishiro Chizuru**  
-*ReLIFE*
+**— Emiya Shirou**  
+*Fate/stay night*
 
 <!--END_ANIME_QUOTE-->
 

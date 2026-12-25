@@ -53,10 +53,10 @@
 
 
 
-> Do you have enough swords, King of Heroes?
+> Once you miss the opportunity to say something, the words become increasingly toxic. The best thing to do is to just say everything.
 
-**— Emiya Shirou**  
-*Fate/stay night*
+**— Hayashida Nana**  
+*Golden Time*
 
 <!--END_ANIME_QUOTE-->
 

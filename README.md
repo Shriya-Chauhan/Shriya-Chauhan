@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/65231-2QpM2yw2X86k.png" width="180" /></p>
 
+> There is no way to train your heart to be invulnerable.
 
-> Once you miss the opportunity to say something, the words become increasingly toxic. The best thing to do is to just say everything.
-
-**— Hayashida Nana**  
-*Golden Time*
+**— Lubbock**  
+*Akame ga Kill!*
 
 <!--END_ANIME_QUOTE-->
 

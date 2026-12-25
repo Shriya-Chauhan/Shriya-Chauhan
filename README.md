@@ -53,10 +53,10 @@
 
 
 
-> History is always made by the wisdom of the old and the passion of the young. Pave the way for a new age, youngsters of the next generation!
+> I don't understand what I say that makes people so mad. I don't understand how they feel. I know that's because I haven't properly socialized, I've tried to learn. I've tried to study up on it, but I just don't know what's right.
 
-**— Donten ni Warau**  
-*Laughing Under the Clouds*
+**— Hishiro Chizuru**  
+*ReLIFE*
 
 <!--END_ANIME_QUOTE-->
 

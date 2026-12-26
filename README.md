@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b24515-4v85Z9CqCe0Y.png" width="180" /></p>
 
-> She's an idiot, right?
 
-**— Yui**  
-*Angel Beats!*
+> I don't intentionally ignore anyone. Their words simply don't resonate with me.
+
+**— Asaba Yuki**  
+*You and Me.*
 
 <!--END_ANIME_QUOTE-->
 

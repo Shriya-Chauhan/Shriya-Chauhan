@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/65231-2QpM2yw2X86k.png" width="180" /></p>
 
-> There is no way to train your heart to be invulnerable.
 
-**— Lubbock**  
-*Akame ga Kill!*
+> Miwako, George is Bi. He is gender blind.
+
+**— Daisuke Yamamoto**  
+*Paradise Kiss*
 
 <!--END_ANIME_QUOTE-->
 

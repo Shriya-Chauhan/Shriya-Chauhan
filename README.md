@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b24515-4v85Z9CqCe0Y.png" width="180" /></p>
 
+> She's an idiot, right?
 
-> Miwako, George is Bi. He is gender blind.
-
-**— Daisuke Yamamoto**  
-*Paradise Kiss*
+**— Yui**  
+*Angel Beats!*
 
 <!--END_ANIME_QUOTE-->
 

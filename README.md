@@ -53,10 +53,10 @@
 
 
 
-> I don't intentionally ignore anyone. Their words simply don't resonate with me.
+> Gekokujou.
 
-**— Asaba Yuki**  
-*You and Me.*
+**— Wakashi Hiyoshi**  
+*Prince Of Tennis*
 
 <!--END_ANIME_QUOTE-->
 

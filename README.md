@@ -53,10 +53,10 @@
 
 
 
-> Your own feelings are the most important, when it comes to enjoying the interesting things in life. If you just follow what someone else says to do, or just do what you're told, you won't even be able to enjoy the things you like.
+> We're all born with selfish desires so we can relate to those feelings in others. But kindness is created individually by each person... So it's easy to misunderstand when someone is trying to be kind to you... But, Tohru, people's differences are something to celebrate.
 
-**— Kagami Junichirou**  
-*Ultimate Otaku Teacher*
+**— Kyoko Honda**  
+*Fruits Basket*
 
 <!--END_ANIME_QUOTE-->
 

@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2075-sWb5Xz76JWdX.png" width="180" /></p>
 
-> What is your drill for?
 
-**— Kamina**  
-*Gurren Lagann*
+> Your own feelings are the most important, when it comes to enjoying the interesting things in life. If you just follow what someone else says to do, or just do what you're told, you won't even be able to enjoy the things you like.
+
+**— Kagami Junichirou**  
+*Ultimate Otaku Teacher*
 
 <!--END_ANIME_QUOTE-->
 

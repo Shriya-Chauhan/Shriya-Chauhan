@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b16589-5V20DgoFpGRH.png" width="180" /></p>
 
+> Those who use cheating as their weapon, will be strangled by cheating in the end.
 
-> It's not about doing what it takes to win. Sei-chan told me before "Winning is just like breathing". Victory isn't something that Sei-chan seeks. It's a natural part of his life. It's a basic bodily function.
-
-**— Reo Mibuchi**  
-*Kuroko's Basketball - duplicate*
+**— Toua Tokuchi**  
+*One Outs*
 
 <!--END_ANIME_QUOTE-->
 

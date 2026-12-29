@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b564-a6LJitrjSfKC.jpg" width="180" /></p>
 
-> [to Yammy Rialgo, as the Espada grips the edge of a hole in the floor] Mala Suerte. I pity you. [shoots the floor just before Yammy's hand, causing him to fall] Oh, and I broke the pillars on every floor on the way up. So, you'll probably fall all the way to the bottom.
 
-**— Uryuu Ishida**  
-*Bleach*
+> It's not about doing what it takes to win. Sei-chan told me before "Winning is just like breathing". Victory isn't something that Sei-chan seeks. It's a natural part of his life. It's a basic bodily function.
+
+**— Reo Mibuchi**  
+*Kuroko's Basketball - duplicate*
 
 <!--END_ANIME_QUOTE-->
 

@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b16589-5V20DgoFpGRH.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b37685-RTNZm8Tb7Sti.jpg" width="180" /></p>
 
-> Those who use cheating as their weapon, will be strangled by cheating in the end.
+> At least in academics, you can control the outcome, whether it's good or bad.
 
-**— Toua Tokuchi**  
-*One Outs*
+**— Shizuku Mizutani**  
+*My Little Monster*
 
 <!--END_ANIME_QUOTE-->
 

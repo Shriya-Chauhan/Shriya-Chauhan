@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b37685-RTNZm8Tb7Sti.jpg" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2009-H7n38Ns1fr0Y.jpg" width="180" /></p>
 
-> At least in academics, you can control the outcome, whether it's good or bad.
+> Billboard brow!!!
 
-**— Shizuku Mizutani**  
-*My Little Monster*
+**— Ino Yamanaka**  
+*Naruto*
 
 <!--END_ANIME_QUOTE-->
 

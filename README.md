@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b69411-lxM0FRvWHqlv.png" width="180" /></p>
 
-> A beast in human's clothing understands better than anyone how people want to be treated.
+> If you can't move with your hands then play with your feet! If you don't have enough fingers, then use your nose as well! Whether you're sad, you're a mess, or you've hit rock bottom, you still have to play! That's how people like us survive.
 
-**— Kurapika**  
-*Hunter x Hunter*
+**— Kaori Miyazono**  
+*Your Lie in April*
 
 <!--END_ANIME_QUOTE-->
 

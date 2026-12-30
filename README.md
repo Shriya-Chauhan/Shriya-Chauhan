@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2009-H7n38Ns1fr0Y.jpg" width="180" /></p>
 
-> Billboard brow!!!
 
-**— Ino Yamanaka**  
-*Naruto*
+> The moon does not mourn over the dead. What it does is shine light on the truth.
+
+**— Shinichi Kudou**  
+*Case Closed*
 
 <!--END_ANIME_QUOTE-->
 

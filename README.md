@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b28-ivA7UGnfE40a.png" width="180" /></p>
 
+> A beast in human's clothing understands better than anyone how people want to be treated.
 
-> The moon does not mourn over the dead. What it does is shine light on the truth.
-
-**— Shinichi Kudou**  
-*Case Closed*
+**— Kurapika**  
+*Hunter x Hunter*
 
 <!--END_ANIME_QUOTE-->
 

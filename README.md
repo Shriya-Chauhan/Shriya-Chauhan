@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2011-WUBm7wMCA6cE.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b162-kfdfqsX7Xjf0.png" width="180" /></p>
 
-> [About Naruto] Well that's typical. Not happy unless he's giving people a heart attack.
+> Those who make mistakes blame themselves and close their hearts. It's impossible to fix the mistake. Men can't return to the past. That's why they drink. Lushes, drunks, sliding alcohol down their throats to try to dilute the memories that can't be forgotten. Frank Marlon, the gunsmith, does nothing but drink, and questions the glass after it's empty. "Am I wrong? Was I wrong?"
 
-**— Iruka Umino**  
-*Naruto*
+**— Vash the Stampede**  
+*Trigun*
 
 <!--END_ANIME_QUOTE-->
 

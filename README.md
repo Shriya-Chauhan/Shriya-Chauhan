@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b69411-lxM0FRvWHqlv.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2011-WUBm7wMCA6cE.png" width="180" /></p>
 
-> If you can't move with your hands then play with your feet! If you don't have enough fingers, then use your nose as well! Whether you're sad, you're a mess, or you've hit rock bottom, you still have to play! That's how people like us survive.
+> [About Naruto] Well that's typical. Not happy unless he's giving people a heart attack.
 
-**— Kaori Miyazono**  
-*Your Lie in April*
+**— Iruka Umino**  
+*Naruto*
 
 <!--END_ANIME_QUOTE-->
 

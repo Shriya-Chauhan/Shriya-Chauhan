@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b67065-Dhec6tE2yWA9.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b22036-Ed3CjwPlDLp4.png" width="180" /></p>
 
-> I'm not highly aware. I'm highly self-aware.
+> If you're going to selfishly admire someone only to be disillusioned later, then maybe you shouldn't try to get to know them better at all.
 
-**— Hachiman Hikigaya**  
-*My Teen Romantic Comedy SNAFU TOO!*
+**— Koyomi Araragi**  
+*Bakemonogatari*
 
 <!--END_ANIME_QUOTE-->
 

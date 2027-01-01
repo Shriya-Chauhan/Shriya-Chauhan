@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b22036-Ed3CjwPlDLp4.png" width="180" /></p>
+<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png" width="180" /></p>
 
-> If you're going to selfishly admire someone only to be disillusioned later, then maybe you shouldn't try to get to know them better at all.
+> Mongrels though they may be, they're still figures of some slight renown
 
-**— Koyomi Araragi**  
-*Bakemonogatari*
+**— Gilgamesh**  
+*Fate/Zero*
 
 <!--END_ANIME_QUOTE-->
 

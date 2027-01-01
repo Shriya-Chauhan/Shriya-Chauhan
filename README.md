@@ -51,12 +51,12 @@
 
 <!--START_ANIME_QUOTE-->
 
-<p align="center"><img src="https://s4.anilist.co/file/anilistcdn/character/large/b2514-hnE6LEdqm7Su.png" width="180" /></p>
 
-> Mongrels though they may be, they're still figures of some slight renown
 
-**— Gilgamesh**  
-*Fate/Zero*
+> I could go one step farther if I wanted to.
+
+**— Son Goku**  
+*Dragon Ball*
 
 <!--END_ANIME_QUOTE-->
 

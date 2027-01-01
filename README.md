@@ -53,10 +53,10 @@
 
 
 
-> I could go one step farther if I wanted to.
+> Those who call themselves hunters always get their prey.
 
-**— Son Goku**  
-*Dragon Ball*
+**— Kite**  
+*Hunter x Hunter*
 
 <!--END_ANIME_QUOTE-->
 

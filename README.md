@@ -53,10 +53,10 @@
 
 
 
-> Being weak is nothing to be ashamed of… Staying weak is!
+> The most inflated egos are often the most fragile.
 
-**— Fuegoleon Vermillion**  
-*Black Clover*
+**— All Might**  
+*My Hero Academia*
 
 <!--END_ANIME_QUOTE-->
 

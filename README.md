@@ -53,10 +53,10 @@
 
 
 
-> Those who call themselves hunters always get their prey.
+> Being weak is nothing to be ashamed of… Staying weak is!
 
-**— Kite**  
-*Hunter x Hunter*
+**— Fuegoleon Vermillion**  
+*Black Clover*
 
 <!--END_ANIME_QUOTE-->
 
